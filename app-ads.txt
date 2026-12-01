@@ -1,3 +1,1 @@
-# TeamTwoPaws — Authorized Digital Sellers (app-ads.txt)
-# Replace pub-0000000000000000 with live AdMob Publisher ID once AdMob app is linked:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1428977391092524, DIRECT, f08c47fec0942fa0
